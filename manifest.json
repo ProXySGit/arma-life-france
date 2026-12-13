@@ -1,0 +1,30 @@
+{
+  "modId": "90334FF0D615485B",
+  "modVersion": "0.1.2",
+  "modSizeMb": 156,
+  "serverAddress": "25.8.200.69:2001",
+  "serverQueryPort": 17777,
+  "discordUrl": "https://discord.gg/eZ6Jr27bBb",
+  "rulesUrl": "https://discord.gg/eZ6Jr27bBb",
+  "maintenance": null,
+  "news": [
+    {
+      "type": "Mise à jour",
+      "title": "Nouveau menu principal",
+      "text": "Interface en verre, actualités et statut du serveur en direct.",
+      "image": 1
+    },
+    {
+      "type": "Info",
+      "title": "Le serveur est en préparation",
+      "text": "Arma Life France est en cours de développement. Les annonces d'ouverture arriveront ici.",
+      "image": 2
+    },
+    {
+      "type": "Communauté",
+      "title": "Rejoins l'aventure",
+      "text": "Le Discord et le règlement seront publiés ici dès l'ouverture du serveur.",
+      "image": 4
+    }
+  ]
+}
