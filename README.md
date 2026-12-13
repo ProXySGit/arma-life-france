@@ -12,7 +12,7 @@ Le serveur est en test privé : pour y accéder, demande une invitation sur le [
 2. Installe [Hamachi](https://vpn.net) et rejoins le réseau de test. Son nom et son mot de passe te sont donnés en privé.
 3. Télécharge et ouvre le launcher.
 4. Windows peut afficher « éditeur inconnu », car le launcher n'est pas signé. Vérifie que le fichier vient bien de cette page, puis clique sur « Informations complémentaires » et « Exécuter quand même ».
-5. Ferme DayZ s'il est ouvert, puis clique sur **Installer**. Le jeu s'ouvre, télécharge le mod (environ 160 Mo) et te connecte au serveur.
+5. Ferme DayZ s'il est ouvert, puis clique sur **Installer**. Le jeu s'ouvre, télécharge le mod (environ 210 Mo) et te connecte au serveur.
 
 Ensuite, il suffit de cliquer sur **Jouer**. Le launcher se met à jour tout seul.
 
