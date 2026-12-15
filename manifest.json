@@ -1,7 +1,10 @@
 {
   "modId": "90334FF0D615485B",
   "modVersion": "0.1.18",
-  "extraMods": [ { "modId": "6B16EB0F24DA67C9", "modVersion": "1.0.2" } ],
+  "extraMods": [
+    { "modId": "6B16EB0F24DA67C9", "modVersion": "1.0.2" },
+    { "modId": "57D06CA795A14024", "modVersion": "1.0.0" }
+  ],
   "modSizeMb": 1190,
   "serverAddress": "25.8.200.69:2001",
   "serverQueryPort": 17777,
